@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TimeZone API Design</title>
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <section class="top-section">
+        <div class="container">
+            <h1>TimeZone API</h1>
+            <h2>Your Current Time Zone</h2>
+
+            <div class="result-box light-box">
+                <div class="result-row">Name Of Time Zone :</div>
+                <div class="result-row lat-long-row">
+                    <span>Lat:</span>
+                    <span>Long:</span>
+                </div>
+                <div class="result-row">Offset STD:</div>
+                <div class="result-row">Offset STD Seconds :</div>
+                <div class="result-row">Offset DST :</div>
+                <div class="result-row">Offset DST Seconds:</div>
+                <div class="result-row">Country:</div>
+                <div class="result-row">Postcode:</div>
+                <div class="result-row">City:</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bottom-section">
+        <div class="container">
+            <h1>Enter Address</h1>
+            <form class="address-form">
+                <input type="text" placeholder="GK2 , New Delhi">
+                <button type="submit">Submit</button>
+            </form>
+
+            <p id="error-message" style="display: none;">
+                Please enter an address!
+            </p>
+
+            <div id="address-result" style="display: none;">
+                <h2>Your result</h2>
+
+                <div class="result-box dark-box">
+                    <div class="result-row">Name Of Time Zone :</div>
+                    <div class="result-row lat-long-row">
+                        <span>Lat:</span>
+                        <span>Long:</span>
+                    </div>
+                    <div class="result-row">Offset STD:</div>
+                    <div class="result-row">Offset STD Seconds :</div>
+                    <div class="result-row">Offset DST :</div>
+                    <div class="result-row">Offset DST Seconds:</div>
+                    <div class="result-row">Country:</div>
+                    <div class="result-row">Postcode:</div>
+                    <div class="result-row">City:</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

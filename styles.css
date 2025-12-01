@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+/* General Layout */
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* ==================
+           Top Section
+        ================== */
+.top-section {
+    background-color: #ffffff;
+    color: #000000;
+    padding: 40px 0;
+}
+
+.top-section h1 {
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.top-section h2 {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+/* ==================
+           Bottom Section
+        ================== */
+.bottom-section {
+    background-color: #000000;
+    color: #ffffff;
+    padding: 40px 0;
+    min-height: 100vh;
+    /* Ensures it fills the screen */
+}
+
+.bottom-section h1 {
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.bottom-section h2 {
+    font-size: 28px;
+    font-weight: bold;
+    margin-top: 40px;
+    margin-bottom: 20px;
+}
+
+/* ==================
+           Form Styles
+        ================== */
+.address-form {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.address-form input[type="text"] {
+    width: 100%;
+    max-width: 600px;
+    padding: 12px;
+    margin-bottom: 15px;
+    background-color: #000000;
+    border: 1px solid #555555;
+    color: #ffffff;
+    font-size: 16px;
+}
+
+.address-form input::placeholder {
+    color: #bbbbbb;
+}
+
+.address-form button {
+    padding: 10px 30px;
+    background-color: #ffffff;
+    color: #000000;
+    border: none;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#error-message{
+    color: #E84444; 
+    font-weight: 700;
+    margin: 20px 0px;
+}
+.result-box {
+    width: 100%;
+    max-width: 800px;
+    padding: 25px;
+    border-style: solid;
+    border-width: 1px;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* Variant for the light section */
+.light-box {
+    background-color: #ffffff;
+    border-color: #cccccc;
+    color: #000000;
+}
+
+/* Variant for the dark section */
+.dark-box {
+    background-color: #000000;
+    border-color: #555555;
+    color: #ffffff;
+}
+
+.result-row {
+    margin-bottom: 10px;
+}
+
+/* Style for the Lat/Long row to sit side-by-side */
+.lat-long-row {
+    display: flex;
+}
+
+.lat-long-row span {
+    flex: 1;
+    /* Each takes up equal space */
+}
